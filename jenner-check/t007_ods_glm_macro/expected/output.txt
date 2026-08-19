@@ -1,0 +1,208 @@
+          The GLM Procedure          
+
+Number of Observations Read        38
+Number of Observations Used        38
+
+                            The GLM Procedure                             
+                        Dependent Variable: height                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       538.15161    538.15161     10.03    0.0031
+Error                  36      1932.30102     53.67503                    
+Corrected Total        37      2470.45263                                 
+
+R-Square  Coeff Var  Root MSE  Height Mean
+--------  ---------  --------  -----------
+0.217835   29.61076  7.326324    24.742105
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+Weight           1  538.15161    538.15161     10.03    0.0031
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+Weight           1    538.15161    538.15161     10.03    0.0031
+
+                                  Parameter Estimates                                   
+
+Parameter  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits          
+---------  --------  --------------  --------  --------  ---------------------  --------
+Intercept  20.40963         1.81236     11.26    <.0001               16.73399  24.08527
+Weight      0.02466         0.00779      3.17    0.0031                0.00887   0.04046
+
+          The GLM Procedure          
+
+Number of Observations Read        38
+Number of Observations Used        38
+
+                            The GLM Procedure                             
+                        Dependent Variable: height                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1        87.65545     87.65545      1.32    0.2574
+Error                  36      2382.79719     66.18881                    
+Corrected Total        37      2470.45263                                 
+
+R-Square  Coeff Var  Root MSE  Height Mean
+--------  ---------  --------  -----------
+0.035482   32.88180  8.135651    24.742105
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+Length2          1   87.65545     87.65545      1.32    0.2574
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+Length2          1     87.65545     87.65545      1.32    0.2574
+
+                                  Parameter Estimates                                   
+
+Parameter  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits          
+---------  --------  --------------  --------  --------  ---------------------  --------
+Intercept  20.98055         3.52505      5.95    <.0001               13.83143  28.12968
+Length2     0.17160         0.14911      1.15    0.2574               -0.13081   0.47401
+
+          The GLM Procedure          
+
+Number of Observations Read        38
+Number of Observations Used        38
+
+                            The GLM Procedure                             
+                        Dependent Variable: height                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       170.50773    170.50773      2.67    0.1110
+Error                  36      2299.94490     63.88736                    
+Corrected Total        37      2470.45263                                 
+
+R-Square  Coeff Var  Root MSE  Height Mean
+--------  ---------  --------  -----------
+0.069019   32.30508  7.992957    24.742105
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+Length3          1  170.50773    170.50773      2.67    0.1110
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+Length3          1    170.50773    170.50773      2.67    0.1110
+
+                                  Parameter Estimates                                   
+
+Parameter  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits          
+---------  --------  --------------  --------  --------  ---------------------  --------
+Intercept  19.52215         3.44829      5.66    <.0001               12.52869  26.51562
+Length3     0.21486         0.13152      1.63    0.1110               -0.05187   0.48159
+
+          The GLM Procedure          
+
+Number of Observations Read        38
+Number of Observations Used        38
+
+                            The GLM Procedure                             
+                       Dependent Variable: length1                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1      2013.62294   2013.62294    135.22    <.0001
+Error                  36       536.08785     14.89133                    
+Corrected Total        37      2549.71079                                 
+
+R-Square  Coeff Var  Root MSE  Length1 Mean
+--------  ---------  --------  ------------
+0.789746   19.04654  3.858929     20.260526
+
+Source          DF   Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ----------  -----------  --------  --------
+Weight           1  2013.62294   2013.62294    135.22    <.0001
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+Weight           1   2013.62294   2013.62294    135.22    <.0001
+
+                                  Parameter Estimates                                   
+
+Parameter  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits          
+---------  --------  --------------  --------  --------  ---------------------  --------
+Intercept  11.87997         0.95461     12.44    <.0001                9.94394  13.81600
+Weight      0.04770         0.00410     11.63    <.0001                0.03938   0.05602
+
+          The GLM Procedure          
+
+Number of Observations Read        38
+Number of Observations Used        38
+
+                            The GLM Procedure                             
+                       Dependent Variable: length1                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1      2545.42383   2545.42383  21375.35    <.0001
+Error                  36         4.28696      0.11908                    
+Corrected Total        37      2549.71079                                 
+
+R-Square  Coeff Var  Root MSE  Length1 Mean
+--------  ---------  --------  ------------
+0.998319    1.70323  0.345083     20.260526
+
+Source          DF   Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ----------  -----------  --------  --------
+Length2          1  2545.42383   2545.42383  21375.35    <.0001
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+Length2          1   2545.42383   2545.42383  21375.35    <.0001
+
+                                  Parameter Estimates                                   
+
+Parameter  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits          
+---------  --------  --------------  --------  --------  ---------------------  --------
+Intercept  -0.00966         0.14952     -0.06    0.9489               -0.31289   0.29358
+Length2     0.92469         0.00632    146.20    <.0001                0.91186   0.93752
+
+          The GLM Procedure          
+
+Number of Observations Read        38
+Number of Observations Used        38
+
+                            The GLM Procedure                             
+                       Dependent Variable: length1                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1      2506.01302   2506.01302   2064.56    <.0001
+Error                  36        43.69777      1.21383                    
+Corrected Total        37      2549.71079                                 
+
+R-Square  Coeff Var  Root MSE  Length1 Mean
+--------  ---------  --------  ------------
+0.982862    5.43786  1.101738     20.260526
+
+Source          DF   Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ----------  -----------  --------  --------
+Length3          1  2506.01302   2506.01302   2064.56    <.0001
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+Length3          1   2506.01302   2506.01302   2064.56    <.0001
+
+                                  Parameter Estimates                                   
+
+Parameter  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits          
+---------  --------  --------------  --------  --------  ---------------------  --------
+Intercept   0.24873         0.47531      0.52    0.6040               -0.71524   1.21270
+Length3     0.82371         0.01813     45.44    <.0001                0.78694   0.86048
+
+
+  Obs  Parameter           betaCI
+-----  ---------  ---------------
+    1  Weight     0.02 ( to 0.01)
+    2  Length2    0.17 ( to 0.15)
+    3  Length3    0.21 ( to 0.13)
+    4  Weight     0.05 ( to 0)
+    5  Length2    0.92 ( to 0.01)
+    6  Length3    0.82 ( to 0.02)
+

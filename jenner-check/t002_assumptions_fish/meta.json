@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_assumptions_fish",
+  "source_file": "lessons/assumptions/practice/fish.sas",
+  "source_blob_sha": "5346ca57bcd5f9c9a436bb68185b6e14cf2f3834",
+  "source_commit": "3cdeaf04415d389b15c0fb23e8b6d7d8d634b2de",
+  "notes": "Linear-regression assumption diagnostics on sashelp.fish, adapted: (1) sashelp.fish is not present in this Jenner deployment, so autoexec.sas substitutes a small inline-DATALINES mock in a 'fish' library with the real sashelp.fish column schema (Species/Weight/Length1-3/Height/Width), and script.sas references fish.fish in place of sashelp.fish; (2) the excerpt is trimmed to the Model Fit / Residual Distribution / Residual Variance / log-transform sections (source script's sqrt-transform section re-creates the 'new' dataset and overwrites the log-transform columns the later PROC REG references -- a pre-existing bug in the source script, reproduced identically under real SAS 9.4 semantics, so it is dropped from the bundle to keep the captured run a clean pass; the log-transform's own scatter plot is corrected from the source's copy-paste 'y=sqLg' to 'y=logLg' to match the dropped section)."
+}

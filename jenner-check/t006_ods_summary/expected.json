@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T06:45:00Z",
+  "_captured_run_id": "r_6a4bd9f54e5a4e76a5c664a9b2bfed1a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CONTENTS completed: 38 observations, 7 variables",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC GLM data=fish.fish",
+    "NOTE: ODS OUTPUT: ParameterEstimates written to 'betas'.",
+    "NOTE: PROC GLM ODS Graphics generated."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T05:45:00Z",
+  "_captured_run_id": "r_218bef990a3e496d939877b3f56dbc53",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CONTENTS completed: 38 observations, 7 variables",
+    "NOTE: PROC SGPLOT data=fish.fish",
+    "NOTE: PROC REG data=fish.fish",
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: PROC REG data=new"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

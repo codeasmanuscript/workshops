@@ -1,0 +1,68 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library FISH assigned path=/tmp/work/r_6a4bd9f54e5a4e76a5c664a9b2bfed1a/work/43e7d455-dab5-4589-a1ae-fa2ba780245b.
+NOTE: DATA fish.fish
+
+NOTE: Processing inline DATALINES (38 lines)
+
+NOTE: Read 38 rows from DATALINES.
+NOTE: Wrote fish.fish (38 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=fish.fish
+
+NOTE: PROC CONTENTS completed: 38 observations, 7 variables
+NOTE: PROC MEANS
+Output Added:
+-------------
+Name:       Summary
+Label:      The MEANS Procedure
+Template:   base.summary
+Path:       Means.Summary
+-------------
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=meansDS
+
+NOTE: PROC PRINT completed: 6 observations printed, 6 variables
+NOTE: DATA meansDS
+
+NOTE: Numeric values have been converted to character values at the places given by: (Line):(Column).
+
+NOTE: Read 6 rows from meansDS.
+NOTE: Wrote meansDS (6 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=meansDS
+
+NOTE: PROC PRINT completed: 6 observations printed, 7 variables
+NOTE: PROC GLM data=fish.fish
+
+Output Added:
+-------------
+Name:       OverallANOVA
+Label:      Analysis of Variance
+Template:   base.overallanova
+Path:       Glm.OverallANOVA
+-------------
+NOTE: ODS OUTPUT: ParameterEstimates written to 'betas'.
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: PROC PRINT data=betas
+
+NOTE: PROC PRINT completed: 6 observations printed, 5 variables
+NOTE: DATA betas
+
+
+NOTE: Read 6 rows from betas.
+NOTE: Wrote betas (6 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=betas
+
+NOTE: PROC PRINT completed: 6 observations printed, 3 variables

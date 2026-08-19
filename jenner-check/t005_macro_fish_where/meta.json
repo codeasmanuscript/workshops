@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_macro_fish_where",
+  "source_file": "lessons/macros/practice/macro-practice.sas",
+  "source_blob_sha": "e7810c884c5019d8713f144e780d52935b6e5397",
+  "source_commit": "3cdeaf04415d389b15c0fb23e8b6d7d8d634b2de",
+  "notes": "Second half of the macro-practice lesson: %means/%sgplot/%reg macros each taking a where= keyword parameter, all called with a filter supplied (sex='M', sex='F', age=14, Weight<200). sashelp.fish -> fish.fish (mock data, same schema) for the one call site that uses it; sashelp.class calls unmodified. Companion to t004_macro_practice (class-only half); split to fit the anonymous-tier execution time budget."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_macro_practice",
+  "source_file": "lessons/macros/practice/macro-practice.sas",
+  "source_blob_sha": "e7810c884c5019d8713f144e780d52935b6e5397",
+  "source_commit": "3cdeaf04415d389b15c0fb23e8b6d7d8d634b2de",
+  "notes": "Class-database macro lesson: %means, %glm, %lesley (PROC REG wrapper), %transform (token-pasted var names), %contents, %print, all against sashelp.class. Trimmed from the source file's second half (which repeats the same macros against sashelp.fish and adds %sgplot/%reg with WHERE=) to fit the anonymous-tier execution time budget -- that fish-based section ships separately as t005_macro_fish_where."
+}

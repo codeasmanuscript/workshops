@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_ods_glm_macro",
+  "source_file": "lessons/ods/practice/practice1.sas",
+  "source_blob_sha": "bc52122fd6e6cf5ddee9d0e7b178258636f00a39",
+  "source_commit": "3cdeaf04415d389b15c0fb23e8b6d7d8d634b2de",
+  "notes": "The %glm macro: loops a list of Y variables x a list of X variables through PROC GLM, capturing ParameterEstimates via ODS OUTPUT per model and combining them. lessons/ods/practice/macros.sas (the %include target, blob 9f33954957ef5948ee8888bd2b4821300b32143d) is inlined since the Jenner runner uploads only autoexec.sas+script.sas. sashelp.fish -> fish.fish (mock data, same schema). `keep Dependent Parameter betaCI;` is trimmed to `keep Parameter betaCI;` as a workaround for a Jenner bug (filed as a regression test): real SAS 9.4's PROC GLM ParameterEstimates ODS table always includes a Dependent column (confirmed via sas-expert + SAS ODS documentation), but Jenner's ODS OUTPUT capture omits it, so the source script's `keep Dependent ...` was correct SAS and fails only against Jenner's current output."
+}

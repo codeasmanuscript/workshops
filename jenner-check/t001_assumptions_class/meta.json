@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_assumptions_class",
+  "source_file": "lessons/assumptions/practice/class.sas",
+  "source_blob_sha": "b5191154414151dd048c35f382d47fc1a5238c2d",
+  "source_commit": "3cdeaf04415d389b15c0fb23e8b6d7d8d634b2de",
+  "notes": "Linear-regression assumption diagnostics (PROC CONTENTS/SGPLOT/REG/UNIVARIATE/GPLOT) against the built-in sashelp.class dataset; runs unmodified, no substitution needed."
+}

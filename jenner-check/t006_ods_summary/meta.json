@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_ods_summary",
+  "source_file": "lessons/ods/practice/code.sas",
+  "source_blob_sha": "ef2de8c03e10c6dfb926327ead0cc9ad58a3b999",
+  "source_commit": "3cdeaf04415d389b15c0fb23e8b6d7d8d634b2de",
+  "notes": "ODS OUTPUT lesson: PROC MEANS stackods -> Summary= dataset, then a linear regression via PROC GLM capturing ParameterEstimates=. sashelp.fish -> fish.fish (mock data, same schema). Two adaptations, both workarounds for Jenner bugs filed as regression tests, not corrections to the source script: (1) StdDev -> Std_Dev in the DATA step, since real SAS 9.4 names the stackods Summary column StdDev (no underscore) but Jenner emits Std_Dev; (2) `keep Dependent Parameter ...` trimmed to drop Dependent, since real SAS's GLM ParameterEstimates ODS table always carries a Dependent column but Jenner's capture omits it. The ANOVA section (`ods output Diff=... ModelANOVA=...`) is dropped entirely -- both are documented PROC GLM ODS tables Jenner's capture currently drops (also filed)."
+}

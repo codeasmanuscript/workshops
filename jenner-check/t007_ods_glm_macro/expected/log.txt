@@ -1,0 +1,129 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library FISH assigned path=/tmp/work/r_b38764ee757d423abef4be64f9085995/work/ad673805-156c-4380-b8d2-6078d36ce633.
+NOTE: DATA fish.fish
+
+NOTE: Processing inline DATALINES (38 lines)
+
+NOTE: Read 38 rows from DATALINES.
+NOTE: Wrote fish.fish (38 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GLM data=fish.fish
+
+NOTE: ODS OUTPUT: ParameterEstimates written to 'beta1'.
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: DATA beta1
+
+
+NOTE: Read 2 rows from beta1.
+NOTE: Wrote beta1 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GLM data=fish.fish
+
+NOTE: ODS OUTPUT: ParameterEstimates written to 'beta2'.
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: DATA beta2
+
+
+NOTE: Read 2 rows from beta2.
+NOTE: Wrote beta2 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GLM data=fish.fish
+
+NOTE: ODS OUTPUT: ParameterEstimates written to 'beta3'.
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: DATA beta3
+
+
+NOTE: Read 2 rows from beta3.
+NOTE: Wrote beta3 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GLM data=fish.fish
+
+NOTE: ODS OUTPUT: ParameterEstimates written to 'beta4'.
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: DATA beta4
+
+
+NOTE: Read 2 rows from beta4.
+NOTE: Wrote beta4 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GLM data=fish.fish
+
+NOTE: ODS OUTPUT: ParameterEstimates written to 'beta5'.
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: DATA beta5
+
+
+NOTE: Read 2 rows from beta5.
+NOTE: Wrote beta5 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GLM data=fish.fish
+
+NOTE: ODS OUTPUT: ParameterEstimates written to 'beta6'.
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: DATA beta6
+
+
+NOTE: Read 2 rows from beta6.
+NOTE: Wrote beta6 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA betas
+
+
+NOTE: Read 1 rows from beta1.
+NOTE: Read 1 rows from beta2.
+NOTE: Read 1 rows from beta3.
+NOTE: Read 1 rows from beta4.
+NOTE: Read 1 rows from beta5.
+NOTE: Read 1 rows from beta6.
+NOTE: Wrote betas (6 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=betas
+
+NOTE: PROC PRINT completed: 6 observations printed, 2 variables

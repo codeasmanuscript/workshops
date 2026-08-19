@@ -1,0 +1,128 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: fish.fish
+Observations:  38
+Variables:     7
+
+Variables:
+
+  Height
+  Length1
+  Length2
+  Length3
+  Species
+  Weight
+  Width
+
+-------------------------------------------------------------------------------
+
+
+  Obs     NAME  SEX  AGE  HEIGHT  WEIGHT
+-----  -------  ---  ---  ------  ------
+    1  Amir     M     13    61.2      95
+    2  Bethany  F     14    63.8     105
+    3  Carlos   M     12    58.5      88
+    4  Diana    F     11      53    62.5
+    5  Ethan    M     15      68     130
+    6  Fiona    F     13    60.5      92
+    7  George   M     14    65.5     115
+    8  Hannah   F     12      57      78
+    9  Ivan     M     11    55.8      72
+   10  Julia    F     15      64     108
+   11  Kevin    M     16    70.5     145
+   12  Lily     F     14      62    97.5
+   13  Marco    M     12    59.3      85
+   14  Nadia    F     13    61.8      93
+   15  Oscar    M     15    67.2     128
+   16  Priya    F     12    55.5      75
+   17  Quinn    M     13      63     100
+   18  Rosa     F     11    52.5      58
+   19  Samuel   M     14      66     120
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : Length1
+
+                              N
+        Species             Obs              N           Mean        Std Dev        Minimum        Maximum
+        --------------------------------------------------------------------------------------------------
+        Perch                 9              9     15.5222222      4.1396793      7.5000000     22.0000000
+        Roach                 7              7     18.3428571      3.3090065     12.9000000     23.5000000
+        Smelt                 7              7     10.3714286      0.6473389      9.3000000     11.3000000
+        --------------------------------------------------------------------------------------------------
+
+                                              Analysis Variable : Length2
+
+                              N
+        Species             Obs              N           Mean        Std Dev        Minimum        Maximum
+        --------------------------------------------------------------------------------------------------
+        Perch                 9              9     16.8777778      4.3057455      8.4000000     23.4000000
+        Roach                 7              7     19.9285714      3.5556126     14.1000000     25.6000000
+        Smelt                 7              7     10.8857143      0.6491753      9.8000000     11.8000000
+        --------------------------------------------------------------------------------------------------
+
+                                              Analysis Variable : Length3
+
+                              N
+        Species             Obs              N           Mean        Std Dev        Minimum        Maximum
+        --------------------------------------------------------------------------------------------------
+        Perch                 9              9     18.0111111      4.6763887      8.8000000     25.2000000
+        Roach                 7              7     22.1857143      3.4676738     16.2000000     27.0000000
+        Smelt                 7              7     12.0142857      0.7625146     10.8000000     13.1000000
+        --------------------------------------------------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable  Label                   N            Mean        Std Dev         Minimum         Maximum
+ --------------------------------------------------------------------------------------------------
+ WEIGHT    Weight in pounds        2     117.5000000      3.5355339     115.0000000     120.0000000
+ HEIGHT    Height in inches        2      65.7500000      0.3535534      65.5000000      66.0000000
+ AGE       Age in years            2      14.0000000      0.0000000      14.0000000      14.0000000
+ --------------------------------------------------------------------------------------------------
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                      Dependent Variable: height Height in inches                                       
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2       197.64509     98.82255    229.45    <.0001
+Error                   7         3.01491      0.43070                    
+Corrected Total         9       200.66000                                 
+
+Root MSE           0.65628    R-Square            0.9850
+Dependent Mean      63.50000    Adj R-Sq            0.9807
+Coeff Var          1.03351
+
+                                Parameter Estimates                                
+
+Variable   Label                   DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  ----------------  --------  --------  --------------  --------  --------
+Intercept  Intercept                1  35.46593         7.65698      4.63    0.0024
+WEIGHT     Weight in pounds         1   0.13155         0.08229      1.60    0.1539
+AGE        Age in years             1   1.02614         1.21486      0.84    0.4262
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                      Dependent Variable: height Height in inches                                       
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2       197.64509     98.82255    229.45    <.0001
+Error                   7         3.01491      0.43070                    
+Corrected Total         9       200.66000                                 
+
+Root MSE           0.65628    R-Square            0.9850
+Dependent Mean      63.50000    Adj R-Sq            0.9807
+Coeff Var          1.03351
+
+                                Parameter Estimates                                
+
+Variable   Label                   DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  ----------------  --------  --------  --------------  --------  --------
+Intercept  Intercept                1  35.46593         7.65698      4.63    0.0024
+WEIGHT     Weight in pounds         1   0.13155         0.08229      1.60    0.1539
+AGE        Age in years             1   1.02614         1.21486      0.84    0.4262
+

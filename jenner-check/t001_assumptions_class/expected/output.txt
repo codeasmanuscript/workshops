@@ -1,0 +1,307 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: sashelp.class
+Observations:  19
+Variables:     5
+Label:         Student measurement data
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  ----------------
+  1  AGE        Num      8          Age in years
+  2  HEIGHT     Num      8          Height in inches
+  3  NAME      Char      8          Student Name
+  4  SEX       Char      1          Gender
+  5  WEIGHT     Num      8          Weight in pounds
+
+-------------------------------------------------------------------------------
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                      Dependent Variable: height Height in inches                                       
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2       453.27123    226.63562    395.86    <.0001
+Error                  16         9.16035      0.57252                    
+Corrected Total        18       462.43158                                 
+
+Root MSE           0.75665    R-Square            0.9802
+Dependent Mean      61.32105    Adj R-Sq            0.9777
+Coeff Var          1.23392
+
+                                Parameter Estimates                                
+
+Variable   Label                   DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  ----------------  --------  --------  --------------  --------  --------
+Intercept  Intercept                1  37.97936         2.91930     13.01    <.0001
+WEIGHT     Weight in pounds         1   0.19323         0.02504      7.72    <.0001
+AGE        Age in years             1   0.34638         0.39041      0.89    0.3881
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  R  (Residual)
+
+                                                        Moments
+
+N                                 19    Sum Weights                       19
+Mean                       -0.000000    Sum Observations           -0.000000
+Std Deviation               0.713378    Variance                    0.508908
+Skewness                    0.183734    Kurtosis                   -0.647479
+Uncorrected SS              9.160349    Corrected SS                9.160349
+Coeff Variation                    .    Std Error Mean              0.163660
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean      -0.000000  Std Deviation  0.713378
+Median    -0.016360  Variance       0.508908
+Mode              .  Range          2.475472
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -1.128231
+1%          -1.128231
+5%          -1.128231
+10%         -1.039884
+25% Q1      -0.640225
+50% Median  -0.016360
+75% Q3       0.449791
+90%          1.194629
+95%          1.347241
+99%          1.347241
+100% Max     1.347241
+
+         Extreme Observations          
+
+      Lowest              Highest
+    Value       Obs     Value       Obs
+---------  --------  --------  --------
+-1.128231        16  0.449791         7
+-1.039884        11  0.682094         2
+-0.866469         4  0.739466        13
+-0.708586        15  1.194629        17
+-0.640225         3  1.347241        14
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.974696191  0.864823864
+Kolmogorov-Smirnov  0.078419913  0.999136856
+Anderson-Darling    0.141841945      0.15
+Cramer-von Mises    0.015923202  0.999632647
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t         0    Pr > |t|    1.0000
+                                    Sign           M      -0.5    Pr >= |M|   1.0000
+                                    Signed Rank    S         0    Pr >= |S|   1.0000
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                      Dependent Variable: height Height in inches                                       
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       452.82055    452.82055    800.95    <.0001
+Error                  17         9.61103      0.56535                    
+Corrected Total        18       462.43158                                 
+
+Root MSE           0.75190    R-Square            0.9792
+Dependent Mean      61.32105    Adj R-Sq            0.9780
+Coeff Var          1.22617
+
+                                Parameter Estimates                                
+
+Variable   Label                   DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  ----------------  --------  --------  --------------  --------  --------
+Intercept  Intercept                1  40.47990         0.75634     53.52    <.0001
+WEIGHT     Weight in pounds         1   0.21439         0.00758     28.30    <.0001
+
+Test of First and Second Moment Specification
+
+Test       Statistic   p Value
+---------  ---------  --------
+White         0.0627    0.9692
+White (F)     0.0265    0.9739
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                      Dependent Variable: height Height in inches                                       
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2       453.27123    226.63562    395.86    <.0001
+Error                  16         9.16035      0.57252                    
+Corrected Total        18       462.43158                                 
+
+Root MSE           0.75665    R-Square            0.9802
+Dependent Mean      61.32105    Adj R-Sq            0.9777
+Coeff Var          1.23392
+
+                                               Parameter Estimates                                                
+
+Variable   Label                   DF  Estimate  Standard Error   t Value  Pr > |t|  Tolerance  Variance Inflation
+---------  ----------------  --------  --------  --------------  --------  --------  ---------  ------------------
+Intercept  Intercept                1  37.97936         2.91930     13.01    <.0001          .                   .
+WEIGHT     Weight in pounds         1   0.19323         0.02504      7.72    <.0001    0.09269            10.78889
+AGE        Age in years             1   0.34638         0.39041      0.89    0.3881    0.09269            10.78889
+
+PROC GPLOT Output
+Data: sashelp.class
+
+Variables: Name, Sex, Age, Height, Weight
+
+      Name         Sex         Age      Height      Weight
+----------  ----------  ----------  ----------  ----------
+      Amir           M          13        61.2          95
+   Bethany           F          14        63.8         105
+    Carlos           M          12        58.5          88
+     Diana           F          11          53        62.5
+     Ethan           M          15          68         130
+     Fiona           F          13        60.5          92
+    George           M          14        65.5         115
+    Hannah           F          12          57          78
+      Ivan           M          11        55.8          72
+     Julia           F          15          64         108
+     Kevin           M          16        70.5         145
+      Lily           F          14          62        97.5
+     Marco           M          12        59.3          85
+     Nadia           F          13        61.8          93
+     Oscar           M          15        67.2         128
+     Priya           F          12        55.5          75
+     Quinn           M          13          63         100
+      Rosa           F          11        52.5          58
+    Samuel           M          14          66         120
+
+Age: N=19, Min=11, Max=16, Mean=13.1579, Sum=250
+Height: N=19, Min=52.5, Max=70.5, Mean=61.3211, Sum=1165.1
+Weight: N=19, Min=58, Max=145, Mean=97.2105, Sum=1847
+                                                The UNIVARIATE Procedure
+                                         Variable:  HEIGHT  (Height in inches)
+
+                                                        Moments
+
+N                                 19    Sum Weights                       19
+Mean                       61.321053    Sum Observations         1165.100000
+Std Deviation               5.068594    Variance                   25.690643
+Skewness                   -0.119445    Kurtosis                   -0.690090
+Uncorrected SS          71907.590000    Corrected SS              462.431579
+Coeff Variation             8.265667    Std Error Mean              1.162815
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      61.321053  Std Deviation   5.068594
+Median    61.800000  Variance       25.690643
+Mode              .  Range          18.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      52.500000
+1%          52.500000
+5%          52.500000
+10%         53.000000
+25% Q1      57.000000
+50% Median  61.800000
+75% Q3      65.500000
+90%         68.000000
+95%         70.500000
+99%         70.500000
+100% Max    70.500000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+52.500000        18  65.500000         7
+53.000000         4  66.000000        19
+55.500000        16  67.200000        15
+55.800000         9  68.000000         5
+57.000000         8  70.500000        11
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t    52.735    Pr > |t|    <.0001
+                                    Sign           M       9.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        95    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                         Variable:  WEIGHT  (Weight in pounds)
+
+                                                        Moments
+
+N                                 19    Sum Weights                       19
+Mean                       97.210526    Sum Observations         1847.000000
+Std Deviation              23.394750    Variance                  547.314327
+Skewness                    0.260882    Kurtosis                   -0.389933
+Uncorrected SS         189399.500000    Corrected SS             9851.657895
+Coeff Variation            24.066067    Std Error Mean              5.367124
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      97.210526  Std Deviation   23.394750
+Median    95.000000  Variance       547.314327
+Mode              .  Range           87.000000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min       58.000000
+1%           58.000000
+5%           58.000000
+10%          62.500000
+25% Q1       78.000000
+50% Median   95.000000
+75% Q3      115.000000
+90%         130.000000
+95%         145.000000
+99%         145.000000
+100% Max    145.000000
+
+          Extreme Observations           
+
+      Lowest               Highest
+    Value       Obs       Value       Obs
+---------  --------  ----------  --------
+58.000000        18  115.000000         7
+62.500000         4  120.000000        19
+72.000000         9  128.000000        15
+75.000000        16  130.000000         5
+78.000000         8  145.000000        11
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  18.11222    Pr > |t|    <.0001
+                                    Sign           M       9.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        95    Pr >= |S|   <.0001
+

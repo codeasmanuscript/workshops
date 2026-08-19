@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_macros_means",
+  "source_file": "lessons/macros/practice/code.sas",
+  "source_blob_sha": "4340975ad37e25d456e189216250ee54122f989b",
+  "source_commit": "3cdeaf04415d389b15c0fb23e8b6d7d8d634b2de",
+  "notes": "Simple %means keyword-parameter macro (var/where=/class=/data=) called twice, once with a where= filter and once without. sashelp.fish -> fish.fish (mock data, same schema). The macro's `where &where;` is guarded with `%if %length(&where)` (the standard SAS optional-filter idiom) since the second call site supplies no where=, and an unguarded `where ;` is a hard syntax error under real SAS 9.4 (confirmed via sas-expert), not something specific to Jenner -- the source script's own two call sites happen to both pass where=, so it never actually exercises this path, but the &others call in this bundle's excerpt does."
+}

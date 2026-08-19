@@ -1,0 +1,255 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: fish.fish
+Observations:  38
+Variables:     7
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  Height     Num      8          
+  2  Length1    Num      8          
+  3  Length2    Num      8          
+  4  Length3    Num      8          
+  5  Species   Char     10          
+  6  Weight     Num      8          
+  7  Width      Num      8          
+
+-------------------------------------------------------------------------------
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: length1                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1      2013.62294   2013.62294    135.22    <.0001
+Error                  36       536.08785     14.89133                    
+Corrected Total        37      2549.71079                                 
+
+Root MSE           3.85893    R-Square            0.7897
+Dependent Mean      20.26053    Adj R-Sq            0.7839
+Coeff Var         19.04654
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  11.87997         0.95461     12.44    <.0001
+Weight            1   0.04770         0.00410     11.63    <.0001
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  R  (Residual)
+
+                                                        Moments
+
+N                                 38    Sum Weights                       38
+Mean                        0.000000    Sum Observations            0.000002
+Std Deviation               3.806424    Variance                   14.488861
+Skewness                    0.292671    Kurtosis                    0.659250
+Uncorrected SS            536.087865    Corrected SS              536.087865
+Coeff Variation       7232204979.454710    Std Error Mean              0.617483
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean       0.000000  Std Deviation   3.806424
+Median    -0.229918  Variance       14.488861
+Mode              .  Range          17.540764
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -8.931879
+1%          -8.931879
+5%          -6.546688
+10%         -4.661422
+25% Q1      -2.113896
+50% Median  -0.229918
+75% Q3       1.795572
+90%          6.367089
+95%          8.579267
+99%          8.608885
+100% Max     8.608885
+
+         Extreme Observations          
+
+      Lowest              Highest
+    Value       Obs     Value       Obs
+---------  --------  --------  --------
+-8.931879         7  5.508885        27
+-6.546688         6  6.367089        31
+-5.892612         5  6.508885        28
+-4.661422        15  8.579267        26
+-4.199268         3  8.608885        29
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.965000018  0.274800981
+Kolmogorov-Smirnov  0.121766103  0.583804317
+Anderson-Darling    0.566481325       0.1
+Cramer-von Mises    0.090762925  0.634680741
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t         0    Pr > |t|    1.0000
+                                    Sign           M        -1    Pr >= |M|   0.8714
+                                    Signed Rank    S     -22.5    Pr >= |S|   0.7489
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: length1                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1      2013.62294   2013.62294    135.22    <.0001
+Error                  36       536.08785     14.89133                    
+Corrected Total        37      2549.71079                                 
+
+Root MSE           3.85893    R-Square            0.7897
+Dependent Mean      20.26053    Adj R-Sq            0.7839
+Coeff Var         19.04654
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  11.87997         0.95461     12.44    <.0001
+Weight            1   0.04770         0.00410     11.63    <.0001
+
+Test of First and Second Moment Specification
+
+Test       Statistic   p Value
+---------  ---------  --------
+White        14.9944    0.0006
+White (F)    11.4061    0.0002
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: logLg                                                
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         6.24461      6.24461    362.50    <.0001
+Error                  36         0.62015      0.01723                    
+Corrected Total        37         6.86476                                 
+
+Root MSE           0.13125    R-Square            0.9097
+Dependent Mean       2.92231    Adj R-Sq            0.9072
+Coeff Var          4.49128
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   1.65442         0.06991     23.66    <.0001
+logWt             1   0.28277         0.01485     19.04    <.0001
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  R  (Residual)
+
+                                                        Moments
+
+N                                 38    Sum Weights                       38
+Mean                       -0.000000    Sum Observations           -0.000001
+Std Deviation               0.129464    Variance                    0.016761
+Skewness                    0.946069    Kurtosis                   -0.137871
+Uncorrected SS              0.620151    Corrected SS                0.620151
+Coeff Variation       -491961984.405049    Std Error Mean              0.021002
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean      -0.000000  Std Deviation  0.129464
+Median    -0.049995  Variance       0.016761
+Mode              .  Range          0.474808
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -0.171631
+1%          -0.171631
+5%          -0.141426
+10%         -0.137441
+25% Q1      -0.091957
+50% Median  -0.049995
+75% Q3       0.078405
+90%          0.220073
+95%          0.282315
+99%          0.303177
+100% Max     0.303177
+
+         Extreme Observations          
+
+      Lowest              Highest
+    Value       Obs     Value       Obs
+---------  --------  --------  --------
+-0.171631        20  0.200431        30
+-0.141426        15  0.220073        28
+-0.140311         8  0.248550        26
+-0.137441        22  0.282315        29
+-0.128817         3  0.303177        31
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.890113392  0.001356171
+Kolmogorov-Smirnov  0.204737192  0.071235442
+Anderson-Darling    1.576627206    0.0001
+Cramer-von Mises    0.281928727  0.152031869
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t         0    Pr > |t|    1.0000
+                                    Sign           M        -5    Pr >= |M|   0.1433
+                                    Signed Rank    S     -41.5    Pr >= |S|   0.5543
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: logLg                                                
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         6.24461      6.24461    362.50    <.0001
+Error                  36         0.62015      0.01723                    
+Corrected Total        37         6.86476                                 
+
+Root MSE           0.13125    R-Square            0.9097
+Dependent Mean       2.92231    Adj R-Sq            0.9072
+Coeff Var          4.49128
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   1.65442         0.06991     23.66    <.0001
+logWt             1   0.28277         0.01485     19.04    <.0001
+
